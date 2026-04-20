@@ -1,0 +1,41 @@
+# --- Secrets / credentials (never commit) ---
+*.env
+.env.*
+*.pfx
+*.key
+*.pem
+credentials.json
+appsettings.Local.json
+.azure/
+.aws/
+
+# --- Generated reports / logs ---
+*.log
+*.csv
+*.json
+!examples/*.json
+!examples/*.csv
+C:/temp/
+/tmp/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- PowerShell ---
+*.ps1xml.bak
+PSScriptAnalyzerSettings.psd1.bak
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
